@@ -77,3 +77,4 @@
 /home/ethan/Repos/BlazorTutorial/BlazorApp1/obj/Debug/net9.0/BlazorApp1.pdb
 /home/ethan/Repos/BlazorTutorial/BlazorApp1/obj/Debug/net9.0/BlazorApp1.genruntimeconfig.cache
 /home/ethan/Repos/BlazorTutorial/BlazorApp1/obj/Debug/net9.0/ref/BlazorApp1.dll
+/home/ethan/Repos/BlazorTutorial/BlazorApp1/obj/Debug/net9.0/BlazorApp1.sourcelink.json
